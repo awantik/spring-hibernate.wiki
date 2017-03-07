@@ -1,47 +1,55 @@
 #Spring Course for 20 hours 
 
-###Module 1
+###Getting Started & Fundamentals (3 Hrs)
+This module talks about what frameworks are & why industry loves them. Advantages of Spring Framework over others. Core concept of Spring Framework. 
 * Introduction to Spring
-* Custom Annotation
-* Reflection 
-* Spring DI 
+* Custom Annotation - Getting entry into the world of declarative programming
+* Reflection - Understanding how Spring Framework was written
+* Spring Dependency Injection or Inversion of Control
 
-###Module 2
-* Spring AOP 
+### Aspect Oriented Programming & Model View Controller (3 Hrs)
+Here, we first try seperating cross cutting concerns from buisness logic using AOP. Spring provides entire infrastructure for web application development based on Model View Controller design architecture.
+* Spring Aspect Oriented Programming
 * Spring MVC - Static Resources, Rendering templates, Images, Form Upload 
 * Spring MVC - File Upload 
-* Junit & Spring JUnit 
 
-###Module 3
-* Spring Boot MVC 
-* Spring Boot MVC with JSP 
-* Spring Schedular 
+###Spring Boot
+A new introduction by Spring to make sure boot strapping Spring application become lot easier. 
+* Spring Boot MVC - Develop a Spring MVC application with just few clicks
+* Spring Boot MVC with JSP - Using JSP as templating language to develop application
+* Spring Schedular - Scheduling application activities using inbuilt quartz schedular.
 
-###Module 4
-* Spring JMS 
-* Spring WebSocket 
-* Spring REST
+###Spring Messaging & REST
+Spring provides entire infrastructure for Messaging Service which gets used in developing websocket application. We get to develop Spring REST client & server.
+* Spring Java Messaging Service - An async infra for messaging between components in spring application 
+* Spring WebSocket - Developing a light weight browser based chat application.
+* Spring REST - Developing a REST server & REST client
  
-###Module 5 
+###Transaction, Caching & Validation (3 Hrs)
+Transaction,Caching & Form-submit validation are important features of framework that could make it adopt in various sensitive applications. Spring provides everything that makes these features available.
 * Spring Transaction 
 * Spring Caching 
 * Spring Validation 
 
-###Module 6
+###Security, Java Persistence API & Spring Testing
+Spring framework provides authentication & authorization. Spring Boot also provides testing framework.   
 * Spring Security 
-* Spring JPA 
+* Spring Java Persistance API 
+* Spring JUnit
 
-###Module 7
-* Introduction to Hibernate
-* get/load/save/persist 
-* Mapping ( One-to-One, Many-to-Many, One-to-Many ) 
-* Compounded Primary Keys 
+###Getting Started with Hibernate
+Introducing Hibernate - an ORM implementation. Spring is widely deployed with Hibernate as its data persistnce mechanism.
+* Simple Hibernate Application - Mapping a class to database table. 
+* get/load/save/persist - Understanding basic Hibernate APIs 
+* Mapping ( One-to-One, Many-to-Many, One-to-Many ) - How hibernate deals with relationships
+* Compounded Primary Keys - Mapping Compounded primary key as a single key
 
-###Module 8
-* Secondary Table 
-* Mapping Super Class 
-* Mapping Collections 
-* Caching 
+###Inheritance & Relationships
+Understanding how a single class can be broken down into multiple tables. Converting base class & derived class relationship into single table. Understaning Primary & Secondary Caching. Secondary caching is achieved using EhCache
+* Secondary Table - Splitting one class into multiple tables
+* Mapping Super Class - Mapping base class & derived class into database table
+* Mapping Collections - Mapping collections like list,set into table
+* Caching - Primary & Secondary Caching
 
 ###Module 9
 * HQL 
