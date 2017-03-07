@@ -51,15 +51,17 @@ Understanding how a single class can be broken down into multiple tables. Conver
 * Mapping Collections - Mapping collections like list,set into table
 * Caching - Primary & Secondary Caching
 
-###Module 9
-* HQL 
-* HCQL  
+###Query Languages
+Various techniques to query hibernate database to fetch results. Understanding Hibernate Transaction.  
+* Hibernate Query Language -  
+* Hibernate Criteria Query Language  
 * Transactions 
 * Criteria, Restrictions, Projections 
 
-###Module 10
+###Integration
+Finally, understading how to integrate spring with hiberate to make a complete application.
 * Named Query 
-* Hibernate Interceptors
+* Hibernate Interceptors - Catch hold of various hibernate transaction & do some pre/post processing
 * Spring Hibernate Integration 
 
 
