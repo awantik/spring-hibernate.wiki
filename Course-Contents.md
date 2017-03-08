@@ -57,8 +57,11 @@ Spring framework provides authentication & authorization. Spring Boot also provi
 ###Getting Started with Hibernate
 Introducing Hibernate - an ORM implementation. Spring is widely deployed with Hibernate as its data persistnce mechanism.
 * Simple Hibernate Application - Mapping a class to database table. 
-* get/load/save/persist - Understanding basic Hibernate APIs 
-* Mapping ( One-to-One, Many-to-Many, One-to-Many ) - How hibernate deals with relationships
+* get() vs load() - Understanding basic Hibernate APIs 
+* save() vs persist() - Similarities & differences
+* One-to-One Mapping
+* One-to-Many Mapping
+* Many-to-Many Mapping
 * Compounded Primary Keys - Mapping Compounded primary key as a single key
 
 ###Inheritance & Relationships
@@ -66,19 +69,25 @@ Understanding how a single class can be broken down into multiple tables. Conver
 * Secondary Table - Splitting one class into multiple tables
 * Mapping Super Class - Mapping base class & derived class into database table
 * Mapping Collections - Mapping collections like list,set into table
-* Caching - Primary & Secondary Caching
+* Understanding caching
+* Primary Caching
+* Configure Secondary caching
 
 ###Query Languages
 Various techniques to query hibernate database to fetch results. Understanding Hibernate Transaction.  
 * Hibernate Query Language -  
 * Hibernate Criteria Query Language  
 * Transactions 
-* Criteria, Restrictions, Projections 
+* Criteria
+* Restrictions
+* Projections 
 
 ###Integration
 Finally, understading how to integrate spring with hiberate to make a complete application.
-* Named Query 
+* Understanding Named Query
 * Hibernate Interceptors - Catch hold of various hibernate transaction & do some pre/post processing
-* Spring Hibernate Integration 
+* Spring Hibernate Integration
+* Spring Hibernate for Spring Security with annotations
+* Storing Spring security password in encrypted format   
 
 
