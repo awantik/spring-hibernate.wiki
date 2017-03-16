@@ -40,15 +40,15 @@
 * Application uses the defined annotation. Application use @YourDefinedAnnotation to tell framework to to deal with.
 * Framework finds places where the annotation was used.And, it interprets accordingly. This is achieved using Reflexions.
 
-####Annotations
+#### Annotations
 * Mechanism for declarative programming.  
 
-####Types of Annotations
+#### Types of Annotations
 * Marker Annotation - No arguments in annotation
 * Single-Value Annotation - Accepts Single arguments
 * Multi-Value Annotation - Accepts multiple values as arguments
 
-####Create a Basic Annotation
+#### Create a Basic Annotation
 * Annotations are created by using @ sign, followed by the keyword interface, and followed by annotation name.
   @interface MyAnnotation{ ...}
 * Members can be declared but looks like methods. We should not provide implementation for these members.
