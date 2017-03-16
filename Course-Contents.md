@@ -18,7 +18,7 @@ Here, we first try seperating cross cutting concerns from buisness logic using A
 * Showing static contents like images
 * File Upload using Spring MVC
 
-###Spring Boot
+### Spring Boot
 A new introduction by Spring to make sure boot strapping Spring application become lot easier. 
 * Introducing Spring Boot 
 * Understanding Project structure
@@ -27,7 +27,7 @@ A new introduction by Spring to make sure boot strapping Spring application beco
 * Spring Boot MVC with JSP - Using JSP as templating language to develop application
 * Spring Schedular - Scheduling application activities using inbuilt quartz schedular.
 
-###Spring Messaging & REST
+### Spring Messaging & REST
 Spring provides entire infrastructure for Messaging Service which gets used in developing websocket application. We get to develop Spring REST client & server.
 * Understanding Messaging Service
 * Spring Java Messaging Service - An async infra for messaging between components in spring application 
@@ -37,7 +37,7 @@ Spring provides entire infrastructure for Messaging Service which gets used in d
 * Developing Spring REST server 
 * Developing Spring REST client
  
-###Transaction, Caching & Validation (3 Hrs)
+### Transaction, Caching & Validation (3 Hrs)
 Transaction,Caching & Form-submit validation are important features of framework that could make it adopt in various sensitive applications. Spring provides everything that makes these features available.
 * Understanding application of Transaction in real applications
 * Spring Transaction 
@@ -45,7 +45,7 @@ Transaction,Caching & Form-submit validation are important features of framework
 * Spring Caching - @Cacheable, @CacheEvict, @CachePut, @Caching, @CacheConfig 
 * Spring Validation - Form validation from Backend of Spring
 
-###Security, Java Persistence API & Spring Testing
+### Security, Java Persistence API & Spring Testing
 Spring framework provides authentication & authorization. Spring Boot also provides testing framework.   
 * Understanding user context, authentication & authorization 
 * Introducing Spring Security
@@ -54,7 +54,7 @@ Spring framework provides authentication & authorization. Spring Boot also provi
 * Testing with JUnit
 * Spring JUnit
 
-###Getting Started with Hibernate
+### Getting Started with Hibernate
 Introducing Hibernate - an ORM implementation. Spring is widely deployed with Hibernate as its data persistnce mechanism.
 * Simple Hibernate Application - Mapping a class to database table. 
 * get() vs load() - Understanding basic Hibernate APIs 
@@ -64,7 +64,7 @@ Introducing Hibernate - an ORM implementation. Spring is widely deployed with Hi
 * Many-to-Many Mapping
 * Compounded Primary Keys - Mapping Compounded primary key as a single key
 
-###Inheritance & Relationships
+### Inheritance & Relationships
 Understanding how a single class can be broken down into multiple tables. Converting base class & derived class relationship into single table. Understaning Primary & Secondary Caching. Secondary caching is achieved using EhCache
 * Secondary Table - Splitting one class into multiple tables
 * Mapping Super Class - Mapping base class & derived class into database table
@@ -73,7 +73,7 @@ Understanding how a single class can be broken down into multiple tables. Conver
 * Primary Caching
 * Configure Secondary caching
 
-###Query Languages
+### Query Languages
 Various techniques to query hibernate database to fetch results. Understanding Hibernate Transaction.  
 * Hibernate Query Language -  
 * Hibernate Criteria Query Language  
@@ -82,7 +82,7 @@ Various techniques to query hibernate database to fetch results. Understanding H
 * Restrictions
 * Projections 
 
-###Integration
+### Integration
 Finally, understading how to integrate spring with hiberate to make a complete application.
 * Understanding Named Query
 * Hibernate Interceptors - Catch hold of various hibernate transaction & do some pre/post processing
