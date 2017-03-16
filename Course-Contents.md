@@ -1,5 +1,5 @@
 
-###Getting Started & Fundamentals (3 Hrs)
+### Getting Started & Fundamentals (3 Hrs)
 This module talks about what frameworks are & why industry loves them. Advantages of Spring Framework over others. Core concept of Spring Framework. 
 * Introduction to Spring
 * Features of Spring Framework
