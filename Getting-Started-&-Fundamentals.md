@@ -123,13 +123,13 @@ IoC is a mechanism where objects define their dependencies, that is, the objects
 ### Using Spring to create objects
 * Create a Maven Project, add dependecies
 
-    <dependency>
-    <groupId>org.springframework</groupId>
-    <artifactId>spring-context</artifactId>
-    <version>4.3.1.RELEASE</version>
-    </dependency>
+>     <dependency>
+>     <groupId>org.springframework</groupId>
+>     <artifactId>spring-context</artifactId>
+>     <version>4.3.1.RELEASE</version>
+>     </dependency>
 
-###ApplicationContext
+### ApplicationContext
 * This is an interface provided by Spring Framework.
 * The main purpose of application context is to provide configuration to the spring application.
 * There are many implementation of this interface
@@ -144,11 +144,11 @@ IoC is a mechanism where objects define their dependencies, that is, the objects
   - @Bean tells spring that the function following it should be executed to create beans in the startup.
   - The beans will be floating in the Spring Container.
 
-###Type of Beans
+### Type of Beans
 * Unnamed Beans - beans created without name @Bean. It should be only one, or else creates confusion to spring framework.This is also known as wiring by type.
 * Named Beans - beans created with name  @Bean(name="bata2"). This is used in wiring by name.
  
-###Scope
+### Scope
 * Singleton/Default - On every getbean, it returns reference of the same object.  
 * Propotype - On every getbean, it returns reference of new object. The bean is created during getContext.
 * Request - The bean with @Request scope is alive in the lifetime request message only.
@@ -158,7 +158,7 @@ Creation of singleton bean happens only in bootup.
 Everytime you do a getBean for a Prototype bean, a new object is getting created.  
 
 
-###Types of auto-wiring
+### Types of auto-wiring
 * When spring boots up ( when you start the application ), it identifies the dependencies by finding @Autowired.
 * It looks for the dependent beans in Spring Container. And, it connects the beans.
 * During bootup reading bean configuration file, spring would have created beans.
