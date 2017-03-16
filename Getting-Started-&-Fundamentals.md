@@ -22,9 +22,12 @@
 
 #### Key Points about Spring Framework
 * Comprehensive infrastructure support for developing robust Java based application really fast.
+* Spring helps development teams everywhere build simple, portable,  fast and flexible JVM-based systems and applications.
 * Sometimes called framework of frameworks - You can have any other framework along with it like Hibernate, JSF, EJB etc.
 
-###Spring Framework consists of 
+***
+
+### Features of Spring Framework 
 * IoC (Inversion of Control) or DI (Dependency Injection)
 * AOP (Aspect Oriented Programming)
 * DAO (Data Access Object) 
