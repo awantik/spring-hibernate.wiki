@@ -34,7 +34,7 @@
 
 ***
 
-## Custom Annotation - Getting entry into the world of declarative programming
+### Custom Annotation - Getting entry into the world of declarative programming
 #### Framework & Application Interaction
 * Frameworks define annotation. This is done using @interface
 * Application uses the defined annotation. Application use @YourDefinedAnnotation to tell framework to to deal with.
