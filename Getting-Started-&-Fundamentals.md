@@ -90,12 +90,12 @@ IoC is a mechanism where objects define their dependencies, that is, the objects
 4. Dependency between classes was solved by making dependency class member of dependent class.
 5. By making one class member of other class, it becomes responsibility of the dependent class to take care of everything.
 
-###Types of Coupling
+### Types of Coupling
 * Not coupled - Changes in once classhas no relevence in other class.
 * Tightly coupled - Changes in one class costs other class to change as well.
 * Loosely Coupled - Two classes are related but changes in one don't have impact on other. 
 
-##Terms
+## Terms
 * Dependent Class - e.g. CarShowroom, The class which is dependent on dependency class
 * Dependency Class - e.g. Car, The class which is being dependent on.
 
@@ -120,14 +120,14 @@ IoC is a mechanism where objects define their dependencies, that is, the objects
 * AnnotationConfigApplicationContext - Implementation class
 * Beans by default are singleton.@Scope can be used to make them prototype
 
-###Using Spring to create objects
+### Using Spring to create objects
 * Create a Maven Project, add dependecies
 
-`    <dependency>`
-    `<groupId>org.springframework</groupId>`
-    `<artifactId>spring-context</artifactId>`
-    `<version>4.3.1.RELEASE</version>`
-    `</dependency>`
+    <dependency>
+    <groupId>org.springframework</groupId>
+    <artifactId>spring-context</artifactId>
+    <version>4.3.1.RELEASE</version>
+    </dependency>
 
 ###ApplicationContext
 * This is an interface provided by Spring Framework.
