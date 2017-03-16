@@ -1,4 +1,7 @@
 ## Topics
+
+***
+
 * Introduction to Spring
 * Features of Spring Framework
 * Custom Annotation - Getting entry into the world of declarative programming
