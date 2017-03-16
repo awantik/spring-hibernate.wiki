@@ -69,7 +69,7 @@
   3. SOURCE - Annotations are to be discarded by the compiler. Won't appear in decompiled class.
 
 ### Reflexion
-####Introduction 
+#### Introduction 
 Mechanism to examine & modify behavior of a class at runtime. Frameworks use reflection to understand Application programmer annotation meaning. 
 
 #### getAnnotations(AnnotationName.class)
