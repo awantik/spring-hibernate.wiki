@@ -68,7 +68,10 @@
   2. RUNTIME - Annotations are to be recorded in the class file by the compiler and retained by the VM at run time, so they may be read reflectively.
   3. SOURCE - Annotations are to be discarded by the compiler. Won't appear in decompiled class.
 
-### Important Functions from Reflexion
+### Reflexion
+####Introduction 
+Mechanism to examine & modify behavior of a class at runtime. Frameworks use reflection to understand Application programmer annotation meaning. 
+
 #### getAnnotations(AnnotationName.class)
 Checks if the class/function have the annotation 'AnnotationName', if present returns an annotation object.
 Use it on class to get class annotation & on method to get method annotation. Can work on .class & .getMethod
@@ -76,3 +79,6 @@ Use it on class to get class annotation & on method to get method annotation. Ca
 #### getMethod("methodname")
 Checks whether method is present in class & returns method object if it is. 
  
+***
+
+###Spring Dependency Injection or Inversion of Control
