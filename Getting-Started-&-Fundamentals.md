@@ -32,7 +32,8 @@
 * Spring MVC web application and RESTful web service framework
 * Foundational support for JDBC, JPA, JMS
 
-![architecture](http://docs.spring.io/spring/docs/current/spring-framework-reference/html/images/spring-overview.png)
+![img](http://docs.spring.io/spring/docs/current/spring-framework-reference/html/images/spring-overview.png)
+
 ***
 
 ### Custom Annotation - Getting entry into the world of declarative programming
