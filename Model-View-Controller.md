@@ -11,9 +11,9 @@ Presentation Layer & mostly deals with content presentation on html,jsp pages
 #### Controller
 Intelligent part of the system, connects model to views.
 
-Spring MVC is web development framework which used DI & have MVC Architecture. Spring MVC makes sure that the code is broken down into model code, view code & controller code. Benefits among many others are - modularity, work segregation.   
+**Spring MVC is web development framework which used DI & have MVC Architecture. Spring MVC makes sure that the code is broken down into model code, view code & controller code. Benefits among many others are - modularity, work segregation. **  
 
-##Components
+## Core Components
 #### DispatcherServlet
 * This is the first entity in Web Server to which Tomcat forwards Http Request
 * This is a class provided by Spring Framework. ( spring-webmvc jar)
@@ -30,8 +30,6 @@ Spring MVC is web development framework which used DI & have MVC Architecture. S
 
 #### Views
 * Controller gets the data & finalizes the view.
-* 
-
 
 #### InternalViewResolver
 * DS sends request to right controller
@@ -85,35 +83,35 @@ Spring MVC is web development framework which used DI & have MVC Architecture. S
 * If commandName = "s", the key of object from view to DS should also be "s".
 
 
-##Annotations
+## Important Annotations
 
-#### Controller
+#### @Controller
 Any class in controller package wanting to be controller needs to be annotated with @Controller.
 
-#### RequestMapping
+#### @RequestMapping
 This provides route information to request URLs. If @RequestMapping("uri") is associated with controller class, then in case of uri match, this class might have function to provide response to request.
 The Function mapping right for http request can do any of the following
   1. Create a ModelAndView object, fill view name & model information. Send this to DispatcherServelet. DS find's view path from view name renders model to it & sends the display page to user.
   2. DS can call function with Model/ModelMap object, in the response creation function these objects can be filled up. And, return only view name to DS.
 
-#### ModelAttribute
+#### @ModelAttribute
 This connects data coming from view to controller.
 Note: Difference between ModelAttribute & commandName - ModelAttribute is for sharing data between view -> controller. And, commandName for controller -> view
 
-#### RequestParam 
+#### @RequestParam 
 For URL created by Http Get Request
 @RequestParam("name") String name, @RequestParam("loc")
 To provide default information - value="name", required=false, defaultValue="World"
 
-#### PathVariable
+#### @PathVariable
 @RequestMapping("/{name}/{location}")
 public ModelAndView getPage(@PathVariable String name, @PathVariable String location){
 The 'name' & 'location' goes to the function parameter name & location
 
-#### ModelAndView
+#### @ModelAndView
 An object of ModelAndView that is created in controller & populated with view-name, model-name & model. This is returned to the caller of controller functions .i.e dispatcher-servlet (DS). DS uses view-name & finds view-path/template. The model-name is passed to view-template. View-template fetches the model data from model-name using expressions.
 
-#### Model and ModelMap
+#### @Model and @ModelMap
 A model or modelMap object reference is passed down from Dispatcher Servlet to controller. Controller adds model-name & model-data to model/modelMap objects. Since, the reference was passed from DS, this information is directly available to DS. And, only view-name is returned in this case to DS. So, similar to ModelAndView both model & view is available to DS. 
 
 #### Static Content
