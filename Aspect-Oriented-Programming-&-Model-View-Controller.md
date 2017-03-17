@@ -55,7 +55,7 @@ It is the process of linking aspects with other objects to create the advised pr
 at compile time, load time or at runtime. Spring AOP performs weaving at the runtime. Connecting the advices to a joint-point function. 
 
 
-##AOP Advice Types
+### AOP Advice Types
 
 Based on the execution strategy of advices, they are of following types.
 
