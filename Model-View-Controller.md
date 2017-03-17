@@ -2,6 +2,8 @@
 * Integrates very well with 3rd party libraries
 * Uses DI for object relations
 
+![spring mvc](https://docs.spring.io/spring/docs/current/spring-framework-reference/html/images/mvc.png.pagespeed.ce.tmIzOTr1gg.png)
+
 #### Model 
 Closer to data or database. Classes mapped to database.
 
