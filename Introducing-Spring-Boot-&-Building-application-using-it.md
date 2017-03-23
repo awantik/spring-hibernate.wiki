@@ -9,7 +9,7 @@
 * Provide production-ready features such as metrics, health checks and externalized configuration
 * Absolutely no code generation and no requirement for XML configuration
 
-###Eclipse packages to be downloaded
+### Eclipse packages to be downloaded
 * Spring IDE
 * Spring Tool Suite
 * SpringSource Tool Suite
