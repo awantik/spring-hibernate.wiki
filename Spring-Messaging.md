@@ -51,7 +51,7 @@ An async infra for messaging between components in spring application
 ## Spring WebSocket - Developing a light weight browser based chat application.
 Websockets are Socket connection over browser using SockJS.
 
-###Message Broker
+### Message Broker
 * Annotate messagebroker class with @EnableWebSocketMessageBroker
 * This is the entity in the websocket server, that receives message from client & decides where to forward & what to do. 
 * Extend AbstractWebSocketMessageBrokerConfigurer to make it message broker class.
@@ -59,7 +59,7 @@ Websockets are Socket connection over browser using SockJS.
 * Two types of message broker - /topic, /queue - details below
 * Configure end-point, for anybody to reach the server use this end-point
 
-###Configuration 
+### Configuration 
 * Annotated with @Configuration & @EnableWebSocketMessageBroker
 * @EnableWebSocketMessageBroker - This class will provide message broker configuration
 * Configure MessageBroker. there are two types of message broker 
@@ -68,8 +68,8 @@ Websockets are Socket connection over browser using SockJS.
 * MessageBroker needs to enable it's application name "/app". Whenever the url is "/app", it is going to this message broker.
 * Configure end-point here. This the the point to which SockJS connection gets established.
 
-##Flow
-###Server Side
+## Flow
+### Server Side
 For WebSocket Configuration
 * MessageBroker starts
   - gets configured of type queue(one to one) or topic(one to many)
@@ -81,20 +81,20 @@ For Controller
 * @SendTo sends message to the subscribed group.
 * Message is send to client in JSON format
 
-###Client Side (app.js)
+### Client Side (app.js)
 * When client does a connect, use end-point started by server
 * Client needs to tell the server which group it wants to subscribe
 * Client sends message at "/app/hello". "/app" is consumed by messagebroker & "/hello" is consumed by controller
 * Client on receiving the message parses & show the message
 
 
-###connect() at app.js
+### connect() at app.js
 * Create a SockJS with end-point information
 * Stomp Client gets created 
 * Connect to websocket server
 * Subscribe to a group, it will receive messages published to that group 
 
-###sendMesg() at app.js
+### sendMesg() at app.js
 * Convert text into json format & send to connected websocket 
 
  <dependencies>
