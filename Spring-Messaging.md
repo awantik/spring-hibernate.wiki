@@ -33,7 +33,7 @@
   - Create Listener Container Factory Bean - Servelet capable of listening messages
   - Message converter bean - Serelize message to json
 
-###Configuring Listener
+### Configuring Listener
 * In a component class 
 
     @JmsListener(destination = "mailbox", containerFactory = "myFactory")
