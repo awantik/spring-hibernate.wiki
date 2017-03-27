@@ -42,3 +42,11 @@ This function will be executed after every test case of class
 When a class is annotated with RunWith or extends a class with @RunWith, JUnit will invoke associated class to run test cases.
 
 DEMO
+
+### Testing Controller
+
+DEMO
+
+### Testing using Spring Boot
+
+DEMO
