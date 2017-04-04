@@ -17,7 +17,7 @@ DEMO
 
 DEMO
 
-## Relationships
+## Inheritance
 * Child class when hibernated may hold all non-transiant information avaiable from parent to be mapped to database
 
 DEMO
