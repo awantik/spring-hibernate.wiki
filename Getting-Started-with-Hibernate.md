@@ -148,3 +148,15 @@ Notes:
 ***
 ## DEMO
 ***
+
+### One to One mapping
+
+DEMO - Email & Mesg Demo
+
+### One to Many mapping
+
+DEMO - 
+
+### Many to Many mapping
+
+DEMO - Meeting & Employee
