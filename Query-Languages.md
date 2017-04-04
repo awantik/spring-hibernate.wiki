@@ -85,19 +85,32 @@
 * count - property count
 * max, min, sum 
 
-## Pagination using Query
-### setFirstResult
-### setMaxResults
-
 ### JOIN
 * HQL supports inner joins, left outer join, right outer join & full join.
 * Have Student class & Address Class. Address is member of Student class
 * "SELECT S.name, A.CITY from Student S INNER JOIN S.address A" 
 
-### Criteria
+### Hibernate Criteria Query Language
+* Criteria interface provides many methods to provide criteria
+* With ease java programmers can add conditions.
+
+DEMO
+
+### Restriction
+* Provides methods that can be used in criteria
+* lt,gt,like etc.
 
 DEMO
 
 ### Projection
+* Fetch data from a particular column
 
 DEMO
+
+***
+
+### Hibernate Named Query
+* Some queries needs to be done at multiple places.
+* Named Query is an aliasing mechanism.
+* @NamedQueries - Envelops around the queries
+* @NamedQuery - Each query will be enveloped around this. 
