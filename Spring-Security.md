@@ -75,3 +75,7 @@ All the below checks are happening for the logged in user.
 * configure - urls & the roles which have permissions to access the urls
 
 Spring Security chooses the best algorithm for the application.
+
+***
+DEMO - Spring Hibenate for Spring Security with annotations. Saving password in encrypted form 
+***
