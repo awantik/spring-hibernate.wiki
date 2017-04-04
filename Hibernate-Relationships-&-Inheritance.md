@@ -16,3 +16,9 @@ DEMO
 * Many-to-Many mapping is usually implemented in database using a Join Table. For example we can have Employee and meeting and Employee_Meeting table for many-to-many mapping. Every Employee can have multiple Meeting and every Meeting can have multiple employee, so we have a many to many mapping here.
 
 DEMO
+
+## Relationships
+* Child class when hibernated may hold all non-transiant information avaiable from parent to be mapped to database
+
+DEMO
+
