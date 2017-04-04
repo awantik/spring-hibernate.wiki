@@ -8,4 +8,6 @@
 * Implement the functions wherever you want to tap & read object's information.
 * And, when creating session factory, call setInterceptor() and pass Interceptor class object.
 
-** DEMO **
+***
+DEMO
+***
